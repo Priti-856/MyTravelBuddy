@@ -1,4 +1,4 @@
-# Agentic AI Travel Planner & Concierge — Production Edition ✈️ 🌍
+# My Travel Buddy : Agentic AI Travel Planner & Concierge — Production Edition ✈️ 🌍
 
 A production-ready **Agentic AI Travel Planner** built with **LangGraph, Groq LLM Engine, Hybrid RAG (Dense Vector + BM25 + Reciprocal Rank Fusion), Multi-Tool Orchestration, Human-in-the-Loop (HITL) Interrupts, Reflection & Validation, and Automated Evaluation Benchmarking**.
 
