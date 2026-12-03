@@ -2,7 +2,7 @@
 name = "ai-travel-agent"
 version = "0.2.0"
 description = "Free-tier AI travel agent using Gemini, LangGraph, Streamlit and SerpApi"
-authors = ["Vishal"]
+authors = ["Priti"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
